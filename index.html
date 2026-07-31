@@ -3,147 +3,278 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emergency Guide</title>
+<title>JhoChaNileShy | Emergency Preparedness Guide</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <style>
-body{
+
+*{
 margin:0;
-font-family:Arial,sans-serif;
-background:#f4f7fa;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#F8F6F2;
 color:#333;
 }
 
-header{
-background:#d62828;
-color:white;
-padding:30px;
-text-align:center;
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(255,255,255,.9);
+backdrop-filter:blur(12px);
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+z-index:999;
 }
 
-nav{
-background:#003049;
-padding:15px;
-text-align:center;
+.logo{
+font-family:'Playfair Display',serif;
+font-size:28px;
+font-weight:bold;
+color:#2E4A3D;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
 }
 
 nav a{
-color:white;
 text-decoration:none;
-margin:15px;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#5D8A74;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1500&q=80");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:70px;
+font-family:'Playfair Display',serif;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+max-width:750px;
+margin:auto;
+line-height:1.8;
+}
+
+.btn{
+display:inline-block;
+margin-top:40px;
+padding:15px 40px;
+background:white;
+color:#2E4A3D;
+text-decoration:none;
+border-radius:40px;
 font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-4px);
 }
 
 section{
-padding:30px;
+padding:90px 10%;
+}
+
+.title{
+text-align:center;
+font-family:'Playfair Display',serif;
+font-size:42px;
+margin-bottom:20px;
+color:#2E4A3D;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+line-height:2;
+font-size:18px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-top:50px;
 }
 
 .card{
 background:white;
-padding:20px;
-margin:20px auto;
-border-radius:10px;
-max-width:800px;
-box-shadow:0 3px 10px rgba(0,0,0,.1);
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.4s;
 }
 
-h2{
-color:#d62828;
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card h3{
+font-family:'Playfair Display',serif;
+margin-bottom:10px;
+color:#2E4A3D;
+}
+
+.card p{
+line-height:1.8;
 }
 
 footer{
-background:#003049;
+background:#2E4A3D;
 color:white;
+padding:40px;
 text-align:center;
-padding:20px;
-margin-top:30px;
+margin-top:80px;
 }
 
-button{
-background:#d62828;
-color:white;
-padding:12px 20px;
-border:none;
-border-radius:5px;
-cursor:pointer;
-}
-
-button:hover{
-background:#b71c1c;
-}
 </style>
 </head>
 
 <body>
 
-<header>
-<h1>🚨 Emergency Guide</h1>
-<p>Know what to do before, during, and after emergencies.</p>
-</header>
-
 <nav>
-<a href="#road">Road Crash</a>
-<a href="#drowning">Drowning</a>
-<a href="#calamities">Calamities</a>
-<a href="#hotlines">Hotlines</a>
+
+<div class="logo">
+JhoChaNileShy
+</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#guides">Guides</a></li>
+</ul>
+
 </nav>
 
-<section>
+<section class="hero">
 
-<div class="card" id="road">
-<h2>🚑 Road Crash</h2>
-<ul>
-<li>Stay calm.</li>
-<li>Call 911 immediately.</li>
-<li>Check if the area is safe.</li>
-<li>Do not move seriously injured people unless they are in immediate danger.</li>
-<li>Provide first aid only if trained.</li>
-</ul>
-</div>
+<div>
 
-<div class="card" id="drowning">
-<h2>🌊 Drowning</h2>
-<ul>
-<li>Call for help.</li>
-<li>Throw a life buoy or rope.</li>
-<li>Do not jump into the water unless trained.</li>
-<li>Start CPR if the person is not breathing.</li>
-</ul>
-</div>
+<h1>Prepared. Informed. Protected.</h1>
 
-<div class="card" id="calamities">
-<h2>🌎 Natural Calamities</h2>
+<p>
 
-<h3>🌍 Earthquake</h3>
-<p>Drop, Cover, and Hold On. Stay away from windows.</p>
+Welcome to <b>JhoChaNileShy</b>, an emergency preparedness guide designed to provide practical, reliable, and easy-to-follow information before, during, and after emergencies. Explore detailed guides that help you respond calmly, protect yourself, and make informed decisions when every second matters.
 
-<h3>🌧 Flood</h3>
-<p>Move to higher ground. Never walk or drive through floodwaters.</p>
+</p>
 
-<h3>🌀 Typhoon</h3>
-<p>Stay indoors. Prepare emergency supplies and monitor official updates.</p>
-
-<h3>🔥 Fire</h3>
-<p>Evacuate immediately using the nearest safe exit. Never use elevators.</p>
+<a href="#guides" class="btn">
+Explore the Guide
+</a>
 
 </div>
 
-<div class="card" id="hotlines">
-<h2>📞 Emergency Hotlines</h2>
-<p><strong>National Emergency:</strong> 911</p>
-<p><strong>Philippine Red Cross:</strong> 143</p>
-<p><strong>Police:</strong> Contact your local station.</p>
-<p><strong>Fire Department:</strong> Contact your local fire station.</p>
+</section>
+
+<section id="about">
+
+<h2 class="title">
+About This Guide
+</h2>
+
+<div class="about">
+
+<p>
+
+This website serves as a modern emergency preparedness guide inspired by elegant editorial layouts and Pinterest-style design. Rather than presenting only short reminders, every emergency topic explains what to do, why each action matters, common mistakes to avoid, and practical tips for different situations such as being at home, in school, outdoors, or inside a vehicle.
+
+</p>
+
 </div>
 
-<div style="text-align:center">
-<button onclick="alert('Preparedness saves lives!')">Safety Reminder</button>
+</section>
+
+<section id="guides">
+
+<h2 class="title">
+Emergency Library
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Earthquake</h3>
+<p>Detailed guidance before, during, and after an earthquake in different environments.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1570288685369-f7305163d0e3?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Fire</h3>
+<p>Essential steps to safely respond to residential, school, and workplace fires.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1547683905-f686c993aae5?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Flood</h3>
+<p>Understand evacuation, flood hazards, and post-flood safety measures.</p>
+</div>
+</div>
+
 </div>
 
 </section>
 
 <footer>
-<h3>Prepared Today. Safe Tomorrow.</h3>
-<p>© 2026 Emergency Guide</p>
+
+<h3>JhoChaNileShy</h3>
+
+<p>
+
+Prepared. Informed. Protected.
+
+</p>
+
 </footer>
 
 </body>
